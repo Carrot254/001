@@ -1,0 +1,14 @@
+{
+  "name": "kongxun-chengan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "空巡城安无人机市政巡检与闭环处置平台",
+  "scripts": {
+    "start": "runtime\\node.exe server.mjs",
+    "accounts:init": "runtime\\node.exe scripts/create-demo-accounts.mjs",
+    "test:backend": "runtime\\node.exe scripts/backend-smoke-check.mjs",
+    "test:ui": "runtime\\node.exe scripts/smoke-check.mjs",
+    "test": "runtime\\node.exe scripts/backend-smoke-check.mjs && runtime\\node.exe scripts/smoke-check.mjs"
+  }
+}
